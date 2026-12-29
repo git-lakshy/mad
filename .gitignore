@@ -1,0 +1,12 @@
+# Machine-specific files: never commit these
+.idea/
+*.iml
+.gradle/
+build/
+local.properties
+.kotlin/
+captures/
+.cxx/
+.externalNativeBuild/
+.DS_Store
+.remember/
