@@ -6,7 +6,7 @@ Each folder is a standalone Android Studio project.
 |---|---|
 | `BusinessCard` | Business card layout |
 | `Calculator` | Basic calculator |
-| `Wallpaper` | Changes the wallpaper every 5 seconds |
+| `Wallpaper` | Changes the wallpaper on each button click |
 | `Counter` | Start/stop counter using a thread and handler |
 | `Signup` | Sign up, log in and welcome screens |
 
